@@ -1,0 +1,5 @@
+---
+layout: null
+---
+{% capture portfolio %}{% include_relative Rohan-Portfolio/index.html %}{% endcapture %}
+{{ portfolio | replace: '"media/', '"Rohan-Portfolio/media/' }}
